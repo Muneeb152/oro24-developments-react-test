@@ -1,0 +1,1246 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #F6F6F6;
+  font-family: 'Avenir Next', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.dashboard-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #F6F6F6;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #E6E6E6;
+  border-top-color: #B18A09;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dash-header {
+  position: relative;
+  height: 77px;
+  background: #323132;
+}
+
+.dash-header-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #323132;
+  border-bottom: 1px solid #3E3E3E;
+}
+
+.dash-header-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 0 204px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-logo img {
+  width: 107px;
+  height: 49px;
+}
+
+.dash-nav {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.dash-nav-item {
+  font-size: 14px;
+  font-weight: 400;
+  color: #7A7A7A;
+  text-decoration: none;
+  line-height: 1.366;
+  cursor: pointer;
+}
+
+.dash-nav-item.active {
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.dash-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.dash-express-btn {
+  width: 87px;
+  height: 34px;
+  background: #B18A09;
+  border-radius: 30px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.dash-lang {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dash-flag {
+  width: 15px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.dash-lang span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #FFFFFF;
+  text-transform: uppercase;
+}
+
+.dash-cart {
+  position: relative;
+}
+
+.dash-cart svg {
+  fill: #FFFFFF;
+}
+
+.dash-cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 14px;
+  height: 14px;
+  background: #EE5F5F;
+  border-radius: 50%;
+  font-size: 9px;
+  font-weight: 400;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dash-notification svg {
+  fill: #FFFFFF;
+}
+
+.dash-user {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dash-user span {
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+
+.dash-user svg {
+  fill: #FFFFFF;
+}
+
+.dash-hero {
+  height: 343px;
+  background: linear-gradient(270deg, rgba(246, 246, 246, 0) 0%, rgba(255, 255, 255, 1) 100%),
+    url('../assets/service-banner.png') right center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.dash-hero-content {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 0 204px;
+  width: 100%;
+}
+
+.dash-hero h1 {
+  font-family: 'Avenir Next', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 33px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 179%;
+  letter-spacing: 0%;
+  color: #323132;
+  max-width: 875px;
+  margin: 0;
+}
+
+.dash-hero .hero-highlight {
+  font-weight: 700;
+}
+
+.dash-hero .hero-subtitle {
+  font-family: 'Avenir Next', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 33px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 179%;
+  letter-spacing: 0%;
+  color: #323132;
+  max-width: 875px;
+  margin: 0;
+}
+
+.dash-services-header {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 30px 203px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-services-header h2 {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #323132;
+  margin: 0;
+}
+
+.dash-nav-arrows {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-arrow-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: 1px solid #E6E6E6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dash-arrow-btn:hover {
+  background: #F6F6F6;
+  border-color: #323132;
+}
+
+.dash-arrow-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.dash-services-carousel {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 0 203px 40px;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: #F6F6F6;
+}
+
+.dash-services-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.dash-service-card {
+  flex: 0 0 180px;
+  width: 180px;
+  height: 180px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.dash-service-card.active {
+  background: #323132;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dash-service-card:hover:not(.active) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dash-service-card.active .dash-service-name {
+  color: #F6F6F6;
+  font-weight: 600;
+}
+
+.dash-service-icon {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.dash-service-name {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #323132;
+  text-align: center;
+  margin: 0;
+}
+
+.dash-main-content {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 20px 204px;
+  display: grid;
+  grid-template-columns: 709px 591px;
+  gap: 20px;
+  align-items: start;
+}
+
+.dash-service-types {
+  background: #F6F6F6;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.dash-service-types h3 {
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000000;
+  margin: 0 0 20px 0;
+}
+
+.dash-types-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dash-type-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  border: 0.5px solid #E4E4E4;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 235px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-type-card.selected {
+  background: rgba(177, 138, 9, 0.05);
+  border-color: #B18A09;
+}
+
+.dash-type-image {
+  width: 130px;
+  height: 130px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dash-type-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dash-type-info {
+  padding: 20px 20px 0 170px;
+  flex: 1;
+}
+
+.dash-premium-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #B18A09;
+  border-radius: 11px;
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.dash-type-info h4 {
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000000;
+  margin: 0 0 8px 0;
+}
+
+.dash-type-info p {
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #555555;
+  margin: 0;
+}
+
+.dash-type-meta {
+  display: flex;
+  gap: 8px;
+  padding: 15px 20px;
+  border-top: 0.5px solid #E6E6E6;
+  margin-left: 150px;
+}
+
+.dash-meta-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.dash-meta-tag svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.dash-type-card.selected .dash-meta-tag {
+  background: transparent;
+}
+
+.dash-meta-tag span {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000000;
+}
+
+.dash-type-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px 20px 170px;
+}
+
+.dash-type-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.dash-price-label {
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #7A7A7A;
+  margin-bottom: 2px;
+}
+
+.dash-price-value {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.dash-currency-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  margin-bottom: -2px;
+}
+
+.dash-price-value span {
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #000000;
+}
+
+.dash-add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 30px;
+  font-family: 'Avenir Next', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dash-add-btn:hover {
+  background: #000000;
+  color: #FFFFFF;
+}
+
+.dash-add-btn:hover svg path {
+  stroke: #FFFFFF;
+}
+
+.dash-add-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.dash-detail-panel {
+  background: #F6F6F6;
+  border-radius: 10px;
+}
+
+.dash-detail-panel h3 {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #323132;
+  margin-bottom: 20px;
+}
+
+.dash-detail-content {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.dash-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 27px 25px 0;
+}
+
+.dash-detail-header h4 {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #000000;
+  margin: 0;
+}
+
+.dash-detail-price-top {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dash-detail-price-top .dash-currency-icon {
+  width: 19px;
+  height: 18px;
+}
+
+.dash-detail-price-top span {
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #000000;
+}
+
+.dash-detail-image {
+  width: 100%;
+  height: 252px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.dash-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.dash-detail-description {
+  padding: 0 25px 20px;
+}
+
+.dash-detail-description p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #555555;
+  margin-bottom: 12px;
+}
+
+.dash-detail-description strong {
+  color: #555555;
+}
+
+.dash-detail-table {
+  margin: 0 25px 20px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.dash-table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: #323132;
+  padding: 9px 18px;
+}
+
+.dash-table-header span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.366;
+  color: #FFFFFF;
+}
+
+.dash-table-header span:last-child {
+  text-align: right;
+}
+
+.dash-table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: #F6F6F6;
+  padding: 11px 18px;
+}
+
+.dash-table-row span {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #000000;
+}
+
+.dash-table-row span:last-child {
+  text-align: right;
+}
+
+.dash-whats-included {
+  padding: 0 25px 20px;
+}
+
+.dash-whats-included p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.366;
+  color: #555555;
+}
+
+.dash-detail-add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 20px 25px 25px;
+  padding: 15px 20px;
+  background: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  max-width: calc(100% - 50px);
+}
+
+.dash-detail-add-btn:hover {
+  background: #000000;
+  color: #FFFFFF;
+}
+
+.dash-detail-add-btn:hover svg path {
+  stroke: #FFFFFF;
+}
+
+.dash-detail-add-btn svg {
+  width: 17px;
+  height: 15px;
+}
+
+.dash-pagination {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 20px 204px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dash-page-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1C1C1C;
+  cursor: pointer;
+}
+
+.dash-page-btn.active {
+  background: #B18A09;
+  border: 1px solid #B18A09;
+  color: #FFFFFF;
+}
+
+.dash-page-btn.prev,
+.dash-page-btn.next {
+  background: transparent;
+}
+
+.dash-footer {
+  background: #B18A09;
+  padding: 20px 0;
+}
+
+.dash-footer-content {
+  max-width: 1728px;
+  margin: 0 auto;
+  padding: 0 204px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-copyright {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 2%;
+  color: #F6F6F6;
+}
+
+.dash-footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.dash-footer-links span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 2%;
+  color: #F6F6F6;
+  cursor: pointer;
+}
+
+.dash-footer-links span:last-child {
+  font-weight: 500;
+}
+
+@media (max-width: 1400px) {
+
+  .dash-header-content,
+  .dash-hero-content,
+  .dash-services-header,
+  .dash-services-carousel,
+  .dash-main-content,
+  .dash-pagination,
+  .dash-footer-content {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .dash-main-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dash-header-content {
+    padding: 0 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .dash-logo {
+    order: 1;
+  }
+
+  .dash-nav {
+    display: none;
+  }
+
+  .dash-header-actions {
+    order: 2;
+    gap: 16px;
+  }
+
+  .dash-express-btn {
+    padding: 8px 16px;
+    font-size: 11px;
+  }
+
+  .dash-user span {
+    font-size: 14px;
+  }
+
+  .dash-hero {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .dash-hero-content {
+    padding: 0 20px;
+  }
+
+  .dash-hero h1,
+  .dash-hero .hero-subtitle {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  .dash-services-header {
+    padding: 20px 20px 16px;
+  }
+
+  .dash-services-header h2 {
+    font-size: 24px;
+  }
+
+  .dash-services-carousel {
+    padding: 0 20px 30px;
+  }
+
+  .dash-service-card {
+    flex: 0 0 140px;
+    width: 140px;
+    height: 140px;
+    padding: 20px;
+  }
+
+  .dash-service-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .dash-service-name {
+    font-size: 14px;
+  }
+
+  .dash-main-content {
+    padding: 20px 20px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dash-service-types {
+    padding: 20px;
+  }
+
+  .dash-service-types h3 {
+    font-size: 22px;
+  }
+
+  .dash-types-list {
+    gap: 12px;
+  }
+
+  .dash-type-card {
+    min-height: auto;
+  }
+
+  .dash-type-image {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    margin-bottom: 12px;
+  }
+
+  .dash-type-info {
+    padding: 0 15px 12px;
+  }
+
+  .dash-type-info h4 {
+    font-size: 18px;
+  }
+
+  .dash-type-meta {
+    flex-wrap: wrap;
+    padding: 12px 15px;
+    margin-left: 0;
+    gap: 8px;
+  }
+
+  .dash-meta-tag {
+    font-size: 11px;
+  }
+
+  .dash-meta-tag svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .dash-type-footer {
+    padding: 0 15px 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .dash-price-value span {
+    font-size: 18px;
+  }
+
+  .dash-add-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .dash-detail-panel {
+    padding: 20px;
+  }
+
+  .dash-detail-panel h3 {
+    font-size: 22px;
+  }
+
+  .dash-detail-header h4 {
+    font-size: 18px;
+  }
+
+  .dash-detail-price-top span {
+    font-size: 20px;
+  }
+
+  .dash-detail-image {
+    height: 200px;
+    padding: 20px;
+  }
+
+  .dash-detail-description {
+    padding: 16px 20px;
+  }
+
+  .dash-detail-table {
+    margin: 0 20px 16px;
+  }
+
+  .dash-table-header,
+  .dash-table-row {
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+
+  .dash-whats-included {
+    padding: 0 20px 16px;
+  }
+
+  .dash-detail-add-btn {
+    margin: 16px 20px 20px;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .dash-pagination {
+    padding: 20px 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dash-page-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .dash-footer-content {
+    padding: 0 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .dash-footer-links {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .dash-copyright {
+    font-size: 14px;
+  }
+
+  .dash-footer-links span {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dash-header {
+    height: auto;
+    min-height: 60px;
+  }
+
+  .dash-header-content {
+    padding: 12px 16px;
+  }
+
+  .dash-logo img {
+    width: 80px;
+    height: auto;
+  }
+
+  .dash-header-actions {
+    gap: 12px;
+  }
+
+  .dash-express-btn {
+    display: none;
+  }
+
+  .dash-lang span {
+    display: none;
+  }
+
+  .dash-flag {
+    width: 20px;
+    height: 14px;
+  }
+
+  .dash-user span {
+    font-size: 12px;
+  }
+
+  .dash-hero {
+    padding: 32px 0;
+  }
+
+  .dash-hero-content {
+    padding: 0 16px;
+  }
+
+  .dash-hero h1,
+  .dash-hero .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .dash-services-header {
+    padding: 16px 16px 12px;
+  }
+
+  .dash-services-header h2 {
+    font-size: 20px;
+  }
+
+  .dash-nav-arrows {
+    gap: 8px;
+  }
+
+  .dash-arrow-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .dash-arrow-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .dash-services-carousel {
+    padding: 0 16px 24px;
+    gap: 12px;
+  }
+
+  .dash-service-card {
+    flex: 0 0 120px;
+    width: 120px;
+    height: 120px;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .dash-service-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .dash-service-name {
+    font-size: 12px;
+  }
+
+  .dash-main-content {
+    padding: 16px 16px;
+  }
+
+  .dash-service-types {
+    padding: 16px;
+  }
+
+  .dash-service-types h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .dash-type-card {
+    border-radius: 8px;
+  }
+
+  .dash-type-image {
+    height: 160px;
+  }
+
+  .dash-premium-badge {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  .dash-type-info h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .dash-type-info p {
+    font-size: 11px;
+  }
+
+  .dash-detail-panel {
+    padding: 16px;
+  }
+
+  .dash-detail-panel h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .dash-detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 16px 0;
+  }
+
+  .dash-detail-header h4 {
+    font-size: 16px;
+  }
+
+  .dash-detail-price-top span {
+    font-size: 18px;
+  }
+
+  .dash-detail-price-top .dash-currency-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .dash-detail-image {
+    height: 180px;
+    padding: 16px;
+  }
+
+  .dash-detail-description {
+    padding: 12px 16px;
+  }
+
+  .dash-detail-description p {
+    font-size: 11px;
+  }
+
+  .dash-detail-table {
+    margin: 0 16px 12px;
+  }
+
+  .dash-table-header,
+  .dash-table-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 8px 12px;
+  }
+
+  .dash-table-header span,
+  .dash-table-row span {
+    text-align: left !important;
+  }
+
+  .dash-whats-included {
+    padding: 0 16px 12px;
+  }
+
+  .dash-whats-included p {
+    font-size: 11px;
+  }
+
+  .dash-detail-add-btn {
+    margin: 12px 16px 16px;
+    font-size: 13px;
+  }
+
+  .dash-pagination {
+    padding: 16px;
+    gap: 6px;
+  }
+
+  .dash-page-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .dash-footer {
+    padding: 16px 0;
+  }
+
+  .dash-footer-content {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .dash-copyright {
+    font-size: 12px;
+  }
+
+  .dash-footer-links {
+    gap: 12px;
+  }
+
+  .dash-footer-links span {
+    font-size: 12px;
+  }
+}
